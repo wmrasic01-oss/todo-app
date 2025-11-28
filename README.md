@@ -1,16 +1,75 @@
-# React + Vite
+# Todo App - My First React Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, beautiful Todo application built with React and Vite. This was my first React project to learn the fundamentals of React development.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ✅ Add new todos
+- ✅ Mark todos as complete (click to toggle)
+- ✅ Delete todos
+- ✅ See remaining todo count
+- ✅ Beautiful, modern UI with gradient background
+- ✅ Responsive design
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** - JavaScript library for building user interfaces
+- **Vite** - Fast build tool and development server
+- **CSS3** - Modern styling with gradients and animations
+- **JavaScript (ES6+)** - Modern JavaScript features
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+```bash
+git clone https://github.com/wmrasic01-oss/todo-app.git
+cd todo-app
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to the URL shown (usually `http://localhost:5173`)
+
+## 🎯 What I Learned
+
+This project helped me understand:
+- React components and JSX
+- useState hook for state management
+- Event handling (onClick, onSubmit)
+- Lists and keys in React
+- Conditional rendering
+- Form handling
+- CSS styling and responsive design
+
+## 📸 Screenshots
+
+The app features a beautiful purple gradient background with a clean, modern card-based design.
+
+## 🔮 Future Improvements
+
+- [ ] Local storage to persist todos
+- [ ] Edit todo functionality
+- [ ] Filter todos (all, active, completed)
+- [ ] Dark/light mode toggle
+- [ ] Drag and drop to reorder todos
+
+## 📝 License
+
+This project is open source and available for learning purposes.
+
+## 👨‍💻 Author
+
+**Walter Rasic**
+- GitHub: [@wmrasic01-oss](https://github.com/wmrasic01-oss)
+
+---
+
+Built with ❤️ as my first React project
